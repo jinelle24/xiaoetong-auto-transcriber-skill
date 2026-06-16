@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local outputs and media
+outputs/
+download/
+*.mp3
+*.mp4
+*.m4a
+*.wav
+*.aac
+*.mov
+*.mkv
+*.webm
+
+# Local downloader and credentials
+work/
+config.json
+*.cookie
+*.cookies
+
+# Local runtimes, model caches, and third-party binaries
+tools/
+.venv/
+venv/
+models/
+.cache/
